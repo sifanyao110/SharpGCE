@@ -1,0 +1,18 @@
+data_root: "./data"
+img_size: [256, 256]
+batch_size: 8
+epochs: 100
+base_dim: 64
+
+training:
+  lr: 0.0001          # 数字，没有引号
+  betas: [0.5, 0.999] # 数组格式
+  weight_decay: 0.0001 # 数字，不要加引号
+  adv_weight: 0.1
+  recon_weight: 1.0
+  edge_weight: 0.3
+
+paths:
+  model_dir: "./saved_models"
+  log_dir: "./logs"
+  vis_dir: "./visualizations"
